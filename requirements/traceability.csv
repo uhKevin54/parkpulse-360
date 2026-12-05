@@ -1,0 +1,26 @@
+ID,Requirement,Owner,Priority,Acceptance criterion,Test
+R01,Registration and authentication,Mobile/Web,Must,Valid account signs in; invalid credentials rejected,T01
+R02,Real-time availability,Backend,Must,Fresh occupancy updates within 30 seconds; stale after 120 seconds,T02
+R03,Interactive map,Mapping,Must,"Map pins show price, capacity and timestamp",T03
+R04,Reservations,Backend,Must,Concurrent requests for last space yield one confirmed booking,T04
+R05,Digital payment,Payment,Must,Duplicate callback creates no duplicate charge,T05
+R06,History and receipts,Web,Must,User sees only own bookings and itemized receipts,T06
+R07,Operator dashboard,Web,Must,Operator edits only assigned garage rates and capacity,T07
+R08,Occupancy analytics,Backend,Must,Report matches seeded occupancy totals,T08
+R09,Notifications,Mobile,Must,Confirmation and closure alerts delivered or queued,T09
+R10,Navigation integration,Mapping,Must,Route opens correct garage entrance,T10
+R11,ParkForecast,Backend,Should,15/30/60 minute forecasts display uncertainty,T11
+R12,WeatherShield,Mapping,Should,Closed garages excluded; covered preference applied,T12
+R13,CampusSync,Mobile,Should,Opt-in arrival schedule produces recommendations,T13
+R14,EventPulse,Backend,Should,Event demand scenario changes forecast,T14
+R15,AccessFirst,Mapping,Should,Unknown accessibility excluded when required,T15
+R16,RevenueIQ,Web,Should,Revenue and utilization reconcile to transaction ledger,T16
+R17,SmartScore,Backend,Should,Weighted scores reproduce published examples,T17
+R18,Cancellation and refund,Payment,Must,Eligible cancellation releases inventory and records refund,T18
+R19,Security,Backend,Must,Role checks deny cross-tenant access; MFA for admins,T19
+R20,Performance,Backend,Must,Search p95 <= 2 seconds at 500 concurrent users,T20
+R21,Reliability,Backend,Must,99.9% monthly service availability target,T21
+R22,Accessibility,Web,Must,Keyboard and screen reader checks against WCAG 2.2 AA,T22
+R23,Privacy,Backend,Must,Deletion request removes eligible personal data within 30 days,T23
+R24,Recovery,Backend,Must,Restore drill meets RPO 15 min and RTO 2 hours,T24
+R25,Auditability,Payment,Must,Every rate change and refund has actor and timestamp,T25

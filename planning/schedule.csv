@@ -1,0 +1,10 @@
+ID,Work package,Start week,End week,Predecessors,Owner
+A,"Charter, interviews and research",1,2,None,PM
+B,"Architecture, contracts and UX",3,4,A,Backend/Mapping
+C,"Identity, inventory and maps",5,6,B,Backend/Mobile/Web
+D,Booking and concurrency,7,8,C,Backend
+E,"Payments, receipts and refunds",9,10,D,Payment
+F,"Forecast, weather, campus, events, access and analytics",7,12,C,All feature teams
+G,Integration and security testing,13,14,"E,F",QA
+H,Controlled pilot and training,15,15,G,PM/QA
+I,Acceptance and handover,16,16,H,PM

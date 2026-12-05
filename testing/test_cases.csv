@@ -1,0 +1,26 @@
+Test,Requirement,Procedure / expected result,Status
+T01,R01,Valid account signs in; invalid credentials rejected,Planned; not executed
+T02,R02,Fresh occupancy updates within 30 seconds; stale after 120 seconds,Planned; not executed
+T03,R03,"Map pins show price, capacity and timestamp",Planned; not executed
+T04,R04,Concurrent requests for last space yield one confirmed booking,Planned; not executed
+T05,R05,Duplicate callback creates no duplicate charge,Planned; not executed
+T06,R06,User sees only own bookings and itemized receipts,Planned; not executed
+T07,R07,Operator edits only assigned garage rates and capacity,Planned; not executed
+T08,R08,Report matches seeded occupancy totals,Planned; not executed
+T09,R09,Confirmation and closure alerts delivered or queued,Planned; not executed
+T10,R10,Route opens correct garage entrance,Planned; not executed
+T11,R11,15/30/60 minute forecasts display uncertainty,Planned; not executed
+T12,R12,Closed garages excluded; covered preference applied,Planned; not executed
+T13,R13,Opt-in arrival schedule produces recommendations,Planned; not executed
+T14,R14,Event demand scenario changes forecast,Planned; not executed
+T15,R15,Unknown accessibility excluded when required,Planned; not executed
+T16,R16,Revenue and utilization reconcile to transaction ledger,Planned; not executed
+T17,R17,Weighted scores reproduce published examples,Planned; not executed
+T18,R18,Eligible cancellation releases inventory and records refund,Planned; not executed
+T19,R19,Role checks deny cross-tenant access; MFA for admins,Planned; not executed
+T20,R20,Search p95 <= 2 seconds at 500 concurrent users,Planned; not executed
+T21,R21,99.9% monthly service availability target,Planned; not executed
+T22,R22,Keyboard and screen reader checks against WCAG 2.2 AA,Planned; not executed
+T23,R23,Deletion request removes eligible personal data within 30 days,Planned; not executed
+T24,R24,Restore drill meets RPO 15 min and RTO 2 hours,Planned; not executed
+T25,R25,Every rate change and refund has actor and timestamp,Planned; not executed

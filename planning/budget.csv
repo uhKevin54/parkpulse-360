@@ -1,0 +1,14 @@
+Item,People,Hourly loaded USD,Hours per person,Total USD
+Mobile engineers,3,95,640,182400
+Web engineers,3,90,640,172800
+Backend engineers,4,110,640,281600
+Mapping engineers,2,105,640,134400
+Payment engineers,2,110,640,140800
+QA engineers,3,80,640,153600
+PM / product / UX / security,4,105,640,268800
+Cloud and tools,,,,48000
+Garage adapters and vendor sandbox,,,,72000
+Security and accessibility review,,,,38000
+Pilot training and support,,,,26000
+Contingency,,,,227760
+Total,,,,1746160

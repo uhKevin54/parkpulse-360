@@ -1,0 +1,11 @@
+Risk,Probability 1-5,Impact 1-5,Score,Owner,Mitigation,Trigger
+Stale occupancy,4,5,20,Backend,Suppress stale bookings; reconcile feed,Feed older than 120 sec
+Double booking,3,5,15,Backend,Atomic inventory holds and load test,Any oversell
+Payment outage,3,5,15,Payment,"Idempotency, retry and reconciliation",Provider timeout spike
+Flood or closure,3,5,15,Mapping,Operator closure override; no unsafe routing,Closure alert
+Forecast error,4,3,12,Backend,Baseline model and confidence label,MAE above 10 points
+Privacy breach,2,5,10,Security,"Least privilege, encryption, incident drill",Unauthorized access
+Vendor delay,4,4,16,PM,Mock adapter; contract gate week 4,No sandbox access
+Accessibility mismatch,3,5,15,Mapping,Verify facility data; exclude unknown,Failed access audit
+Semester slippage,3,4,12,PM,Defer Should features; protect core,Critical path slips 3 days
+Low adoption,3,3,9,Product,Usability tests and operator training,Pilot opt-in below target
